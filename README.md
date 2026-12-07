@@ -1,6 +1,6 @@
-# [Your Full Name]: FOOP Portfolio
+# [Regina Audrey Chua]: FOOP Portfolio
 
-> One short line about you. Example: Grade 12 Pre-CS learner who likes solving problems with Java.
+> I walked through Confusion with Java.
 
 **School:** Ateneo de Davao University Senior High School
 **Course:** Fundamentals of Object-Oriented Programming (Java)
@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **[your first name]**. In two or three sentences, tell the reader who you are and what you hope to take in college.
+Hi! I'm **Regina**. In two or three sentences, tell the reader who you are and what you hope to take in college.
 
 ---
 
